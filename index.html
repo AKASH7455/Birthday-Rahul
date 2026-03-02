@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Birthday Surprise - Rahul</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts-container"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <audio id="birthdayAudio" preload="auto">
+                <source src="Happy Birthday Song.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <button class="surprise-btn" onclick="toggleBirthdaySong()">
+                <i data-lucide="gift"></i>
+                Click to Open Surprise
+            </button>
+        </div>
+    </section>
+
+    <!-- BIRTHDAY HEADING -->
+    <section class="birthday-section">
+        <h1 class="birthday-title">
+            Happy Birthday Rahul
+            <i data-lucide="party-popper"></i>
+        </h1>
+        <p class="birthday-subtitle">
+            Wishing you an amazing year filled with joy and success.
+        </p>
+    </section>
+
+    <!-- MEMORIES SECTION -->
+    <section class="memories-section">
+        <div class="memories-card">
+            <h2 class="memories-title">
+                <i data-lucide="heart"></i>
+                Life Memories
+            </h2>
+            <p class="memories-text">
+                Every moment with you is a beautiful memory.
+            </p>
+            <audio id="tuHaiToAudio" preload="auto">
+                <source src="tu-hai-to.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <button class="memories-btn" id="openGallery" onclick="toggleTuHaiToSong()">
+                <i data-lucide="images"></i>
+                View Our Memories
+            </button>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section" id="gallerySection">
+        <div class="gallery-grid">
+            <div class="gallery-item large"><img src="rahul1.jpg" alt="Memory 1"></div>
+            <div class="gallery-item"><img src="rahul2.jpg" alt="Memory 2"></div>
+            <div class="gallery-item"><img src="rahul3.jpg" alt="Memory 3"></div>
+            <div class="gallery-item large"><img src="rahul4.jpg" alt="Memory 4"></div>
+            <div class="gallery-item"><img src="rahul5.jpg" alt="Memory 5"></div>
+            <div class="gallery-item"><img src="rahul6.jpg" alt="Memory 6"></div>
+            <div class="gallery-item"><img src="rahul7.jpg" alt="Memory 7"></div>
+            <div class="gallery-item large"><img src="rahul8.jpg" alt="Memory 8"></div>
+            <div class="gallery-item"><img src="rahul9.jpg" alt="Memory 9"></div>
+            <div class="gallery-item"><img src="rahul10.jpg" alt="Memory 10"></div>
+            <div class="gallery-item"><img src="rahul11.jpg" alt="Memory 11"></div>
+            <div class="gallery-item large"><img src="rahul12.jpg" alt="Memory 12"></div>
+            <div class="gallery-item"><img src="rahul13.jpg" alt="Memory 13"></div>
+            <div class="gallery-item"><img src="rahul14.jpg" alt="Memory 14"></div>
+            <div class="gallery-item"><img src="rahul15.jpg" alt="Memory 15"></div>
+            <div class="gallery-item large"><img src="rahul16.jpg" alt="Memory 16"></div>
+            <div class="gallery-item"><img src="rahul17.jpg" alt="Memory 17"></div>
+        </div>
+    </section>
+
+    <!-- SONG SECTION -->
+    <section class="song-section">
+        <div class="song-card">
+            <h2 class="song-title">
+                <i data-lucide="music"></i>
+                Special Birthday Song
+            </h2>
+            <button class="song-btn" id="songToggle">
+                <i data-lucide="play"></i>
+                Play Special Song
+            </button>
+            <audio id="birthdaySong" preload="auto">
+                <source src="Tag karna Rahul ko 👬___missbudi1520 _instagram _trending _viralvideos _viralvideos(MP3).mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
